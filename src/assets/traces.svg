@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" preserveAspectRatio="none" fill="none">
+<defs><g id="tracks" stroke="white" stroke-width="1">
+<path opacity="0.9" d="M-10 29h90l75 75h85l32 32h56"/>
+<path opacity="0.8" d="M-10 285h95l62 62h98l85 85h80l65 65"/>
+<path opacity="0.5" d="M-10 35h84l75 75h91l38 38h50"/>
+<path opacity="0.38" d="M-10 291h101l62 62h92l85 85h86l59 59"/>
+<path opacity="0.5" d="M-10 41h78l75 75h97l44 44h44"/>
+<path opacity="0.38" d="M-10 297h107l62 62h86l85 85h92l53 53"/>
+<path opacity="0.5" d="M-10 47h72l75 75h103l50 50h38"/>
+<path opacity="0.38" d="M-10 303h113l62 62h80l85 85h98l47 47"/>
+<path opacity="0.5" d="M-10 53h66l75 75h109l56 56h32"/>
+<path opacity="0.38" d="M-10 309h119l62 62h74l85 85h104l41 41"/>
+<path opacity="0.5" d="M-10 59h60l75 75h115l62 62h26"/>
+<path opacity="0.38" d="M-10 315h125l62 62h68l85 85h110l35 35"/>
+<path opacity="0.5" d="M-10 65h54l75 75h121l68 68h20"/>
+<path opacity="0.38" d="M-10 321h131l62 62h62l85 85h116l29 29"/>
+<path opacity="0.5" d="M-10 71h48l75 75h127l74 74h14"/>
+<path opacity="0.38" d="M-10 327h137l62 62h56l85 85h122l23 23"/>
+<path opacity="0.9" d="M-10 77h42l75 75h133l80 80h8"/>
+<path opacity="0.8" d="M-10 333h143l62 62h50l85 85h128l17 17"/>
+</g></defs><use href="#tracks"/><use href="#tracks" transform="translate(1280 480) rotate(180)"/></svg>

@@ -1,0 +1,46 @@
+---
+layout: base.njk
+---
+<section class="hero frame" aria-labelledby="mast-title">
+  <div class="diagram" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <h1 id="mast-title">{{ title | escape }}<span class="cursor" aria-hidden="true"></span></h1>
+    <p class="slogan">{{ slogan | escape }}{% if sloganAccent %} <span>{{ sloganAccent | escape }}</span>{% endif %}</p>
+    <div class="intro">{{ content | safe }}</div>
+    <div class="actions">
+      <a class="button primary" href="#projects"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 1h5v5H1zm9 0h5v5h-5zM1 10h5v5H1zm9 0h5v5h-5z"/></svg>Explore projects</a>
+      <a class="button" href="https://github.com/Ayonto">{% include "github.njk" %}GitHub</a>
+    </div>
+  </div>
+</section>
+<section class="library frame" id="projects" aria-labelledby="library-title">
+  <div class="section-head"><h2 id="library-title">Project library</h2><span class="count">{{ collections.apps | length }} projects</span></div>
+  <div class="cards">
+    {% for app in collections.apps %}
+    <a class="card" href="{{ app.url }}">
+      <p class="category">{{ app.data.category | escape }}</p>
+      <div class="cover">{% if app.data.screenshots | length %}<img class="cover-screen" src="{{ app.url }}{{ app.data.screenshots[0].file | escape }}" alt="" loading="lazy">{% endif %}
+        <img class="app-icon" src="{{ app.url }}{{ app.data.icon | escape }}" alt="" width="44" height="44">
+      </div>
+      <div class="card-copy"><h3>{{ app.data.title | escape }}</h3><p>{{ app.data.description | escape }}</p></div>
+      <span class="card-link">View project</span>
+    </a>{% endfor %}
+  </div>
+  <p class="library-closing">{{ libraryClosing | escape }}</p>
+</section>
+<section class="gallery frame" id="screenshots" aria-labelledby="screen-title">
+  <div class="section-head"><h2 id="screen-title">Inside the apps</h2></div>
+  <div class="previews">{% for app in collections.apps %}{% if app.data.screenshots | length %}
+    <a href="{{ app.url }}#screenshots" class="preview">
+      <div class="preview-stage">
+        <img src="{{ app.url }}{{ app.data.screenshots[0].file | escape }}" alt="" loading="lazy">
+      </div>
+      <div class="preview-caption">
+        <strong>{{ app.data.title | escape }}</strong>
+        {% set count = app.data.screenshots | length %}
+        <span class="preview-count">{{ count }} screenshot{% if count != 1 %}s{% endif %}</span>
+        <p>{{ app.data.screenshots[0].caption | escape }}</p>
+      </div>
+    </a>
+  {% endif %}{% endfor %}</div>
+</section>

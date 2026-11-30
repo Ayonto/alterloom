@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0c0a">
+  <meta name="description" content="{{ description | escape }}">
+  <title>{% if page.url != "/" %}{{ title | escape }} Â· {% endif %}AlterLoom</title>
+  <link rel="icon" href="/assets/loom.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/plex-mono-600.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      if (localStorage.getItem("alterloom-theme") === "light") document.documentElement.dataset.theme = "light";
+    } catch {}
+  </script>
+  <script src="/assets/interface.js" defer></script>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="bar">
+      <a class="brand" href="/"><img src="/assets/loom.svg" alt="" width="32" height="32">AlterLoom</a>
+      <nav aria-label="Main navigation">
+        <a href="/#projects">Projects</a>
+        <a class="github" href="https://github.com/Ayonto" aria-label="GitHub">{% include "github.njk" %}<span>GitHub</span></a>
+        <button class="theme" type="button" aria-label="Switch to light theme" hidden>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></g>
+            <path class="moon" d="M20.5 14.5a8.7 8.7 0 0 1-11-11 8.8 8.8 0 1 0 11 11Z"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <div class="scroll-ruler" aria-hidden="true" hidden><span class="indicator"></span></div>
+  <main id="main">{{ content | safe }}</main>
+  <footer><div class="wrap bar"><a class="brand" href="/"><img src="/assets/loom.svg" alt="" width="26" height="26">AlterLoom</a><span>Open-source tools by <a href="https://github.com/Ayonto">Ayonto</a></span></div></footer>
+</body>
+</html>
