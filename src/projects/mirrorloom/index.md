@@ -11,6 +11,7 @@ screenshots:
   - file: connect-dark.jpg
     caption: Find a PC on the network or enter its address to connect.
   - file: connect-light.png
+    caption: Share your screen to anyone within your network!
 ---
 ## Play on one PC, watch on another
 
