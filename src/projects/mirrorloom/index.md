@@ -1,15 +1,16 @@
 ---
-title: NexMirror
+title: MirrorLoom
 order: 1
 category: Screen mirroring
 description: Stream your screen and audio from one Windows PC to another over your local network.
-icon: icon.webp
-github: https://github.com/Ayonto/NexMirror
-download: https://github.com/Ayonto/NexMirror/archive/refs/heads/main.zip
-downloadLabel: Download source ZIP
+icon: mirrorloom-icon.png
+github: https://github.com/Ayonto/MirrorLoom
+download: https://github.com/Ayonto/NexMirror/releases/download/v1.2.0/MirrorLoom.exe
+downloadLabel: Download Windows exe
 screenshots:
-  - file: screen.webp
+  - file: connect-dark.jpg
     caption: Find a PC on the network or enter its address to connect.
+  - file: connect-light.png
 ---
 ## Play on one PC, watch on another
 
