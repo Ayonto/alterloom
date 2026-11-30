@@ -8,7 +8,7 @@ github: https://github.com/Ayonto/NexKVM
 download: https://github.com/Ayonto/NexKVM/releases/download/v2.0.0/NexKVM.exe
 downloadLabel: Download for Windows
 screenshots:
-  - file: screen.webp
+  - file: screen.png
     caption: Configure the host and arrange the two screens.
 ---
 ## One keyboard for both desks
