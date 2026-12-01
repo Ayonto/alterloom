@@ -8,13 +8,13 @@ layout: base.njk
     <p class="slogan">{{ slogan | escape }}{% if sloganAccent %} <span>{{ sloganAccent | escape }}</span>{% endif %}</p>
     <div class="intro">{{ content | safe }}</div>
     <div class="actions">
-      <a class="button primary" href="#projects"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 1h5v5H1zm9 0h5v5h-5zM1 10h5v5H1zm9 0h5v5h-5z"/></svg>Explore projects</a>
+      <a class="button primary" href="#projects"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 1h5v5H1zm9 0h5v5h-5zM1 10h5v5H1zm9 0h5v5h-5z"/></svg>Explore Apps</a>
       <a class="button" href="https://github.com/Ayonto">{% include "github.njk" %}GitHub</a>
     </div>
   </div>
 </section>
 <section class="library frame" id="projects" aria-labelledby="library-title">
-  <div class="section-head"><h2 id="library-title">Project library</h2><span class="count">{{ collections.apps | length }} projects</span></div>
+  <div class="section-head"><h2 id="library-title">Apps library</h2><span class="count">{{ collections.apps | length }} projects</span></div>
   <div class="cards">
     {% for app in collections.apps %}
     <a class="card" href="{{ app.url }}">
