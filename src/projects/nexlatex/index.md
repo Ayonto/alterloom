@@ -5,7 +5,7 @@ category: LaTeX editor
 description: Write LaTeX locally, compile on edit, and see your PDF beside the source.
 icon: icon.png
 github: https://github.com/Ayonto/NeXLateX
-download: https://github.com/Ayonto/NeXLateX/releases/download/v1.0.0/NexLateX-win-x64.zip
+download: https://github.com/Ayonto/NeXLateX/releases/download/v2.0.0/NexLateX-Setup-2.0.0.exe
 downloadLabel: Download for Windows
 screenshots:
   - file: 1.png
