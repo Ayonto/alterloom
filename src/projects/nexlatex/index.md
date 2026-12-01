@@ -3,13 +3,23 @@ title: NexLateX
 order: 3
 category: LaTeX editor
 description: Write LaTeX locally, compile on edit, and see your PDF beside the source.
-icon: icon.webp
+icon: icon.png
 github: https://github.com/Ayonto/NeXLateX
 download: https://github.com/Ayonto/NeXLateX/releases/download/v1.0.0/NexLateX-win-x64.zip
 downloadLabel: Download for Windows
 screenshots:
-  - file: screen.webp
-    caption: Edit a LaTeX document in the three-pane workspace.
+  - file: 1.png
+    caption: 
+  - file: 2.png
+    caption: 
+  - file: 3.png
+    caption: Edit a LaTeX document in the three-pane workspace
+  - file: 4.png
+    caption: Both Light and Dark Theme
+  - file: 5.png
+    caption: Quick Shortcuts
+  - file: 6.png
+    caption: 
 ---
 ## From source to typeset page
 
