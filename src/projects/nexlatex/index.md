@@ -9,17 +9,21 @@ download: https://github.com/Ayonto/NeXLateX/releases/download/v1.0.0/NexLateX-w
 downloadLabel: Download for Windows
 screenshots:
   - file: 1.png
-    caption: 
+    caption: Start a new LaTeX project or open an existing folder from the dark welcome screen.
   - file: 2.png
-    caption: 
+    caption: The light welcome screen shows the New Project and Open Folder buttons.
   - file: 3.png
-    caption: Edit a LaTeX document in the three-pane workspace
+    caption: Browse project files and edit LaTeX equations beside the compiled PDF in dark mode.
   - file: 4.png
-    caption: Both Light and Dark Theme
+    caption: Compare the paper geometry source with its typeset equation and diagram in light mode.
   - file: 5.png
-    caption: Quick Shortcuts
+    caption: Use the dark command palette to compile the document, save files, or export a PDF.
   - file: 6.png
-    caption: 
+    caption: Search for project files and look up keyboard shortcuts in the light command palette.
+  - file: 7.png
+    caption: Choose the TeX engine and set how long to wait after typing before the PDF rebuilds.
+  - file: 8.png
+    caption: Adjust the editor font size, word wrap, and theme in the light settings panel.
 ---
 ## From source to typeset page
 
